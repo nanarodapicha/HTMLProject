@@ -1,0 +1,244 @@
+﻿<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="utf-8" />
+    <title>Технически данни</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        nav {
+            width: 100%;
+            max-width: 800px;
+            background-color: black ;
+            border-radius: 8px 8px 0 0;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            padding: 0 10px;
+        }
+
+        .nav-button {
+            flex: 1;
+            background-color: transparent;
+            color: white;
+            border: none;
+            padding: 12px 5px;
+            font-size: 14px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            text-align: center;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+            .nav-button:hover {
+                background-color: rgba(255, 255, 255, 0.1);
+            }
+
+            .nav-button.current {
+                background-color: rgba(255, 255, 255, 0.2);
+                font-weight: bold;
+            }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background-color: white;
+            padding: 40px;
+            border-radius: 0 0 8px 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .logo {
+            font-size: 48px;
+            font-weight: bold;
+            color: black;
+            margin-bottom: 10px;
+        }
+
+        .title {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            font-size: 18px;
+            font-weight: 500;
+            margin: 25px 0 15px 0;
+            color: black;
+        }
+
+        .regulation {
+            font-size: 14px;
+            font-style: italic;
+            margin-bottom: 25px;
+            text-align: center;
+            color: #666;
+        }
+
+        .technical-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 25px;
+            font-size: 14px;
+        }
+
+            .technical-table th {
+                background-color: #f0f0f0;
+                text-align: left;
+                padding: 10px;
+                border: 1px solid #ddd;
+                font-weight: 600;
+            }
+
+            .technical-table td {
+                padding: 10px;
+                border: 1px solid #ddd;
+                vertical-align: top;
+            }
+
+            .technical-table tr:nth-child(even) {
+                background-color: #f9f9f9;
+            }
+
+        .footnotes {
+            font-size: 12px;
+            color: #666;
+            margin-top: 25px;
+        }
+
+            .footnotes p {
+                margin-bottom: 8px;
+            }
+
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="p1.html" class="nav-button">Miele - Ръководство за употреба</a>
+            <a href="p2.html" class="nav-button">Указания за безопасност и предупреждения</a>
+            <a href="p3.html" class="nav-button">Първо пускане в експлоатация</a>
+            <a href="p4.html" class="nav-button">Подреждане на съдове и прибори</a>
+            <a href="p5.html" class="nav-button">Работа</a>
+            <a href="p6.html" class="nav-button current">Технически данни</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="header">
+            <div class="logo">Miele</div>
+            <div class="title">Технически данни</div>
+        </div>
+
+        <div class="subtitle">Технически данни за съдомиялни машини за домашна употреба,</div>
+        <div class="regulation">съгласно делегиран регламент (ЕС) No. 1059/2010</div>
+
+        <table class="technical-table">
+            <tr>
+                <th>МНЕLE</th>
+                <th></th>
+            </tr>
+            <tr>
+                <td>Модел</td>
+                <td>G 4620 SCU</td>
+            </tr>
+            <tr>
+                <td>Номинална мощност в стандартните размери, за стандартния цикъл на почистване</td>
+                <td>9</td>
+            </tr>
+            <tr>
+                <td>Клас на енергийна ефективност</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>A+++ (с най-висока ефективност) до D (с най-ниска ефективност)</td>
+                <td>A+</td>
+            </tr>
+            <tr>
+                <td>Годишна консумация на енергия (AE) <sup>1</sup></td>
+                <td>221 kWh/година</td>
+            </tr>
+            <tr>
+                <td>Консумация на енергия за стандартния цикъл на почистване (E)</td>
+                <td>0,79 kWh</td>
+            </tr>
+            <tr>
+                <td>Консумация на енергия при изключено положение (P) <sup>2</sup></td>
+                <td>0,10 W</td>
+            </tr>
+            <tr>
+                <td>Консумация на енергия в режим на готовност (P)</td>
+                <td>2,00 W</td>
+            </tr>
+            <tr>
+                <td>Средна годишна консумация на вода (AW) <sup>3</sup></td>
+                <td>2,840 литри/година</td>
+            </tr>
+            <tr>
+                <td>Клас на ефективност на сушене</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>A (с най-висока ефективност) to G (с най-ниска ефективност)</td>
+                <td>A</td>
+            </tr>
+            <tr>
+                <td>Стандартна програма, за която се отнася информацията на етикета и енергийния стикер <sup>3</sup></td>
+                <td>ECO</td>
+            </tr>
+            <tr>
+                <td>Времетраене на програмата за стандартния цикъл на почистване</td>
+                <td>194 min</td>
+            </tr>
+            <tr>
+                <td>Продължителност на режима за готовност (T) <sup>4</sup></td>
+                <td>10 min</td>
+            </tr>
+            <tr>
+                <td>Максимални нива на шум</td>
+                <td>46 dB(A) re 1 pW</td>
+            </tr>
+            <tr>
+                <td>За вграждане</td>
+                <td>-</td>
+            </tr>
+
+        </table>
+
+        <div class="footnotes">
+            <p><sup>1</sup> На база на 280 стандартни цикъла на почистване, при използването на студена вода и консумация при ниска режим на захранване. Актуалната консумация на енергия зависи от начина на използване на уреда.</p>
+            <p><sup>2</sup> На база на 280 стандартни цикъла на почистване. Актуалната консумация на вода, зависи от начина на използване на уреда.</p>
+            <p><sup>3</sup> Тази програма е подходяща за почистване на нормално замърсени съдове и е най-ефикасната по отношение на консумация на вода и енергия.</p>
+            <p><sup>4</sup> Ако съдомиялната е оборудвана със система за управление на захранването.</p>
+        </div>
+    </div>
+
+</body>
+</html>

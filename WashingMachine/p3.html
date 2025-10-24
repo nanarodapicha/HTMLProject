@@ -1,0 +1,186 @@
+﻿<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="utf-8" />
+    <title>Първо пускане в експлоатация</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        nav {
+            width: 100%;
+            max-width: 800px;
+            background-color: black;
+            border-radius: 8px 8px 0 0;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            padding: 0 10px;
+        }
+
+        .nav-button {
+            flex: 1;
+            background-color: transparent;
+            color: white;
+            border: none;
+            padding: 12px 5px;
+            font-size: 14px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            text-align: center;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+            .nav-button:hover {
+                background-color: rgba(255, 255, 255, 0.1);
+            }
+
+            .nav-button.current {
+                background-color: rgba(255, 255, 255, 0.2);
+                font-weight: bold;
+            }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background-color: white;
+            padding: 40px;
+            border-radius: 0 0 8px 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .logo {
+            font-size: 48px;
+            font-weight: bold;
+            color: black;
+            margin-bottom: 10px;
+        }
+
+        .title {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .content-wrapper {
+            display: flex;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .left-column {
+            flex: 1;
+        }
+
+        .right-column {
+            flex: 1;
+        }
+
+        .content p {
+            margin-bottom: 15px;
+        }
+
+        .warning-box {
+            border: 1px solid #ccc;
+            padding: 15px;
+            margin: 15px 0;
+            font-size: 14px;
+            font-style: italic;
+        }
+
+        .instruction-img {
+            width: 100%;
+            height: 150px;
+            background-color: #f0f0f0;
+            margin-bottom: 20px;
+            object-fit: cover;
+        }
+
+        .page-info {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eaeaea;
+            font-size: 14px;
+            color: #666;
+        }
+
+        .page-number {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="p1.html" class="nav-button">Miele - Ръководство за употреба</a>
+            <a href="p2.html" class="nav-button">Указания за безопасност и предупреждения</a>
+            <a href="p3.html" class="nav-button">Първо пускане в експлоатация</a>
+            <a href="p4.html" class="nav-button">Подреждане на съдове и прибори</a>
+            <a href="p5.html" class="nav-button">Работа</a>
+            <a href="p6.html" class="nav-button">Технически данни</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="header">
+            <div class="logo">Miele</div>
+            <div class="title">Първо пускане в експлоатация</div>
+        </div>
+
+        <div class="content-wrapper">
+            <div class="left-column">
+                <p>- Извадете долната кошница от камерата за миене и отворете капачката на отделението за сол.</p>
+
+                <div class="warning-box">
+                    <p>При всяко отваряне на капачката на отделението за сол от него изтича вода или солен разтвор.</p>
+                    <p>Поради това отваряйте отделението за сол само за да сипвате сол.</p>
+                </div>
+
+                <p>- Първо напълнете отделението за сол с около 1 литър вода.</p>
+            </div>
+
+            <div class="right-column">
+                <img src="photos/chrome_rP1vk5Md6e.png" alt="Инструкция за пълнене на сол" class="instruction-img">
+
+                <div class="warning-box">
+                    <p>Поставете фунията за пълнене и напълнете толкова сол, че отделението да се напълни. Отделението за сол събира в зависимост от вида сол до 1 kg.</p>
+                </div>
+
+                <p>- Почистете зоната на пълнене от остатъци от сол и след това затегнете капачката на отделението за сол.</p>
+                <p>- След всяко пълнене на сол веднага стартирайте програмата Бърза с програмната опция кратка без съдове за миене, за да може евентуално изтеклият солен разтвор да се разреди и след това да се изпомпи.</p>
+            </div>
+        </div>
+
+     
+    </div>
+
+
+</body>
+</html>

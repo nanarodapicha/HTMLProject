@@ -1,0 +1,215 @@
+﻿<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miele - Ръководство за употреба</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        nav {
+            width: 100%;
+            max-width: 800px;
+            background-color: #000000; 
+            border-radius: 8px 8px 0 0;
+            margin-bottom: 0;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            padding: 0 10px;
+        }
+
+        .nav-button {
+            flex: 1;
+            background-color: transparent;
+            color: white;
+            border: none;
+            padding: 12px 5px;
+            font-size: 14px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            text-align: center;
+        }
+
+            .nav-button:hover {
+                background-color: rgba(255, 255, 255, 0.1);
+            }
+
+            .nav-button.active {
+                background-color: rgba(255, 255, 255, 0.2);
+                font-weight: bold;
+            }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background-color: white;
+            padding: 40px;
+            border-radius: 0 0 8px 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #eaeaea;
+        }
+
+        .logo {
+            font-size: 48px;
+            font-weight: bold;
+            color: black;
+            margin-bottom: 10px;
+        }
+
+        .title {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 20px;
+            font-weight: 500;
+            margin-bottom: 15px;
+        }
+
+        .plate-image {
+            width: 100%;
+            max-width: 500px;
+            height: auto;
+            margin: 0 auto 20px;
+            display: block;
+            border-radius: 4px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .warning {
+            padding: 15px;
+            margin-bottom: 25px;
+            font-size: 16px;
+        }
+
+            .warning strong {
+                color: #d35400;
+            }
+
+        .codes {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #eaeaea;
+            font-size: 14px;
+        }
+
+        .code-item {
+            text-align: center;
+        }
+
+        .code-label {
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+
+            .logo {
+                font-size: 36px;
+            }
+
+            .title {
+                font-size: 20px;
+            }
+
+            .subtitle {
+                font-size: 18px;
+            }
+
+            .codes {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .nav-container {
+                flex-wrap: wrap;
+            }
+
+            .nav-button {
+                flex: 1 0 45%;
+                margin: 2px;
+                border-radius: 4px;
+            }
+        }
+    </style>
+    
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="p1.html" class="nav-button">Miele - Ръководство за употреба</a>
+            <a href="p2.html" class="nav-button">Указания за безопасност и предупреждения</a>
+            <a href="p3.html" class="nav-button">Първо пускане в експлоатация</a>
+            <a href="p4.html" class="nav-button">Подреждане на съдове и прибори</a>
+            <a href="p5.html" class="nav-button">Работа</a>
+            <a href="p6.html" class="nav-button">Технически данни</a>
+
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="header">
+            <div class="logo">Miele</div>
+            <div class="title">Ръководство за употреба</div>
+            <div class="subtitle">Съдомиялна машина</div>
+            <img src="photos/pp.jfif" alt="Чинии" class="plate-image">
+        </div>
+
+        <div class="warning">
+            Прочетете <strong>задължително</strong> ръководството за употреба и монтажния чертеж преди поставяне - монтаж - пускане в експлоатация. Така ще се предпазите и ще предотвратите щети.
+        </div>
+
+        <div class="codes">
+            <div class="code-item">
+                <div class="code-label">bg-BG</div>
+                <div>Език</div>
+            </div>
+            <div class="code-item">
+                <div class="code-label">HG06</div>
+                <div>Модел</div>
+            </div>
+            <div class="code-item">
+                <div class="code-label">M.-Nr. 10 814 270</div>
+                <div>Номер</div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <p>&copy;2025 Boyan Dinev</p>
+    </footer>
+</body>
+
+</html>
+ 
